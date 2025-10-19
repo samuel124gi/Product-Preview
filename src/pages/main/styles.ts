@@ -32,7 +32,7 @@ export const ImageContainer = styled.img`
 `;
 
 export const TextContainer = styled.div`
-  diplay: flex;
+  display: flex;
   flex-direction: column;
   align-items: center;
   padding: 32px;
