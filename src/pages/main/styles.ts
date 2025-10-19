@@ -28,6 +28,7 @@ export const InnerContainer = styled.div`
 export const ImageContainer = styled.img`
   width: 100%;
   height: 100%;
+  object-fit: cover;
 `;
 
 export const TextContainer = styled.div`
